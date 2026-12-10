@@ -20,6 +20,10 @@ An Excel dashboard created to make sales performance easier to understand at a g
 | `dataset.xlsx` | Supporting dataset used for the analysis |
 | `Dashboard.png` | Preview image of the dashboard |
 
+## Dashboard Preview
+
+![Sales Performance Dashboard](Images/dashboard-preview.png)
+
 ## How to use it
 
 1. Open `Summary and DashBoard.xlsx` in Microsoft Excel.
