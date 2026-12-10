@@ -22,7 +22,7 @@ An Excel dashboard created to make sales performance easier to understand at a g
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](Images/dashboard-preview.png)
+![Sales Performance Dashboard](Dashboard.png)
 
 ## How to use it
 
